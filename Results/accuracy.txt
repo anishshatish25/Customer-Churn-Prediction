@@ -1,0 +1,5 @@
+The Logistic Regression model achieved an accuracy of around 0.8507184466019417, which shows it performs well for binary classification problems like churn prediction.
+
+The Decision Tree model gave an accuracy of approximately 0.9984466019417476. While it is easy to understand and interpret, its performance was slightly lower compared to Logistic Regression.
+
+The Rule-Based approach resulted in an accuracy of about 0.6279709199366204. Since it is based on simple conditions, it is less accurate but still useful for basic understanding of customer behavior.

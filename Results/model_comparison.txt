@@ -1,0 +1,5 @@
+In this project, both Logistic Regression and Decision Tree models were used to predict customer churn.
+Among the two, Logistic Regression performed better in terms of accuracy. This is because it is well-suited for binary classification problems and can generalize better on unseen data.
+The Decision Tree model was easier to interpret, but it may have slightly overfitted the training data, which affected its performance.
+The rule-based logic was simple and easy to implement, but it could not match the accuracy of machine learning models since it depends only on fixed conditions.
+Overall, Logistic Regression is the most reliable model for this dataset, while the rule-based approach can be used for basic decision-making.
